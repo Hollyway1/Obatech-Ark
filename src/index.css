@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-lightGray dark:bg-darkGray transition-colors duration-500;
+}
+
+.bg-gradient-light {
+  background: linear-gradient(135deg, #775ED0, #5C7AEA, #00D4FF);
+}
+
+.bg-gradient-dark {
+  background: linear-gradient(135deg, #5C3ACD, #7A4DE8, #00B8FF);
+}
